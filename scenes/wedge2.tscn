@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ber7k8w226mki"]
+
+[ext_resource type="Script" uid="uid://bjv8uvqgei2uw" path="res://scripts/wedge.gd" id="1_2mlyn"]
+[ext_resource type="Texture2D" uid="uid://c24wq45wj1ah1" path="res://icon.svg" id="2_o81mg"]
+
+[node name="Wedge" type="Area3D" unique_id=984308926]
+script = ExtResource("1_2mlyn")
+wedge_texture = ExtResource("2_o81mg")
+label_text = "FART"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=836703499]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1396737166]
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]

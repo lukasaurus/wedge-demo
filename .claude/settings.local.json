@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\GodotGames\\\\wedge-demo\" -Recurse -File | Where-Object { $_.Extension -in \".gd\", \".tscn\", \".gdshader\", \".godot\" } | Select-Object FullName)"
+    ]
+  }
+}

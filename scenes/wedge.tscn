@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dpy47haom0e7y"]
+
+[ext_resource type="Script" uid="uid://bjv8uvqgei2uw" path="res://scripts/wedge.gd" id="1_wedge"]
+
+[node name="Wedge" type="Area3D" unique_id=984308926]
+script = ExtResource("1_wedge")
+wedge_color = Color(0, 0.506491, 0.22199252, 1)
+label_text = "POO"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=836703499]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1396737166]
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
+[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="." to="." method="_on_mouse_exited"]
